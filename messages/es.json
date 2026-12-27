@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "descripcion": "Navegantes Monterrey es una iglesia cristiana en Monterrey, México. Ven como estás."
+  },
+  "comun": {
+    "pendiente": "Pendiente",
+    "traduccion": "traducción de esta página",
+    "saltar": "Saltar al contenido",
+    "menu": "Menú",
+    "cerrar": "Cerrar menú",
+    "idioma": "Idioma",
+    "instagram": "Instagram",
+    "escribenos": "Escríbenos por Instagram",
+    "verMas": "Ver más",
+    "dia": "Día",
+    "hora": "Hora",
+    "fecha": "Fecha",
+    "lugar": "Lugar",
+    "campus": "Campus",
+    "video": "Video",
+    "foto": "Foto",
+    "fotoAnterior": "Foto anterior",
+    "fotoSiguiente": "Foto siguiente"
+  },
+  "nav": {
+    "inicio": "Inicio",
+    "quienesSomos": "Quiénes somos",
+    "ministerios": "Ministerios",
+    "actividades": "Actividades",
+    "preguntas": "Preguntas frecuentes",
+    "recursos": "Recursos"
+  },
+  "pie": {
+    "lema": "Una iglesia cristiana en Monterrey, México."
+  },
+  "noEncontrada": {
+    "titulo": "No encontramos esta página",
+    "texto": "Puede que la dirección haya cambiado.",
+    "volver": "Ir al inicio"
+  },
+  "inicio": {
+    "puente": {
+      "titulo": "El Puente de la Vida",
+      "anterior": "Anterior",
+      "siguiente": "Siguiente",
+      "reiniciar": "Volver a empezar",
+      "de": "de",
+      "pasos": {
+        "amor": {
+          "titulo": "El Dios de amor desea bendecirte",
+          "texto": "Dios es quien nos ama y quiere bendecirnos dándonos la vida eterna.",
+          "v1": "“Porque tanto amó Dios al mundo que dio a su Hijo único, para que todo el que cree en él no se pierda, sino que tenga vida eterna.”",
+          "c1": "Juan 3:16"
+        },
+        "comunion": {
+          "texto": "En el principio, Dios y el ser humano tenían una comunión íntima. Pero algo pasó que hizo que nos separáramos de Dios."
+        },
+        "pecado": {
+          "titulo": "A causa del pecado no podemos recibir la bendición de Dios",
+          "texto": "El pecado es eso que nos separa de Dios. Nos enfrentamos a la muerte eterna y por eso no podemos recibir su bendición.",
+          "v1": "“Pues todos han pecado y están privados de la gloria de Dios.”",
+          "c1": "Romanos 3:23",
+          "v2": "“Porque la paga del pecado es muerte…”",
+          "c2": "Romanos 6:23"
+        },
+        "esfuerzos": {
+          "titulo": "No puedes obtener la vida eterna con tus propios esfuerzos",
+          "texto": "El ser humano intenta librarse del castigo a causa del pecado de muchas formas. Sin embargo, no es posible a través del esfuerzo humano.",
+          "v1": "“Porque por gracia ustedes han sido salvados mediante la fe. Esto no procede de ustedes, sino que es el regalo de Dios y no por obras, para que nadie se jacte.”",
+          "c1": "Efesios 2:8-9"
+        },
+        "cruz": {
+          "titulo": "Jesús murió en la cruz por ti",
+          "texto": "Jesús murió en la cruz y resucitó al tercer día por nosotros, librándonos del pecado.",
+          "v1": "“Pero Dios demuestra su amor por nosotros en esto: en que cuando todavía éramos pecadores, Cristo murió por nosotros.”",
+          "c1": "Romanos 5:8",
+          "v2": "“Porque ante todo les transmití a ustedes lo que yo mismo recibí: que Cristo murió por nuestros pecados según las Escrituras, que fue sepultado, que resucitó al tercer día según las Escrituras.”",
+          "c2": "1 Corintios 15:3-4"
+        },
+        "creer": {
+          "titulo": "La vida eterna se obtiene creyendo en Jesús",
+          "texto": "La cruz de Jesús es el puente de la vida eterna. Jesús nos promete:",
+          "v1": "“Les aseguro que el que oye mi palabra y cree al que me envió tiene vida eterna y no será juzgado, sino que ha pasado de la muerte a la vida.”",
+          "c1": "Juan 5:24"
+        },
+        "fe": {
+          "titulo": "¿Qué es la fe?",
+          "texto": "La fe es recibir a Jesús como tu Salvador en tu corazón. ¿De qué lado estás?",
+          "v1": "“Mas a cuantos lo recibieron, a los que creen en su nombre, les dio el derecho de ser hechos hijos de Dios.”",
+          "c1": "Juan 1:12",
+          "v2": "“Mira que estoy a la puerta y llamo. Si alguno oye mi voz y abre la puerta, entraré, cenaré con él, y él conmigo.”",
+          "c2": "Apocalipsis 3:20"
+        },
+        "oracion": {
+          "titulo": "Te invitamos a recibir a Jesús en tu corazón",
+          "texto": "Si quieres, ora en este momento para creer en esta promesa y abrir la puerta de tu corazón para recibir a Jesús.",
+          "oracion": "“Dios, admito que soy un pecador. Pero agradezco y creo que Jesús murió por mis pecados en la cruz y después resucitó. Ahora creo que eres mi salvador y te abro la puerta de mi corazón. Entra y guía mi vida por favor. En el nombre de Jesús oramos. Amén.”"
+        },
+        "invitacion": {
+          "titulo": "¿Has recibido a Jesús como tu Salvador?",
+          "texto": "Si es así, la Biblia dice que has recibido la vida eterna.",
+          "v1": "“Y el testimonio es este: que Dios nos ha dado la vida eterna y esa vida está en su Hijo. El que tiene al Hijo, tiene la vida; el que no tiene al Hijo de Dios, no tiene la vida.”",
+          "c1": "1 Juan 5:11-12",
+          "cierre": "Si quieres acercarte a Cristo, escríbenos."
+        }
+      },
+      "dibujo": {
+        "descripcion": "Dibujo de dos montañas, el ser humano y Dios, que se separan y se unen con una cruz",
+        "humano": "Ser humano",
+        "dios": "Dios",
+        "pecado": "Pecado",
+        "pecador": "1. Pecador",
+        "juicio": "2. Juicio",
+        "muerte": "3. Muerte",
+        "moralidad": "Moralidad",
+        "religion": "Religión",
+        "obras": "Buenas obras",
+        "jesucristo": "Jesucristo",
+        "murio": "1. Murió por nuestros pecados",
+        "sepultado": "2. Fue sepultado",
+        "resucito": "3. Resucitó al tercer día",
+        "oir": "Oír",
+        "creer": "Creer",
+        "vida": "1. Vida eterna",
+        "sinJuicio": "2. Sin juicio",
+        "deMuerte": "3. De la muerte",
+        "aVida": "a la vida",
+        "recibir": "Recibir",
+        "esteLado": "¿Este lado?",
+        "oEsteLado": "¿O este lado?"
+      }
+    },
+    "portada": {
+      "titulo": "¿Buscas conocer más a Cristo y tener una relación más profunda con Él?",
+      "boton": "Visítanos",
+      "fotoAlt": "Navegantes Monterrey en sus actividades. Foto"
+    },
+    "versiculo": {
+      "texto": "Más bien, busquen primeramente el reino de Dios y su justicia, y todas estas cosas les serán añadidas.",
+      "cita": "Mateo 6:33 (NVI)",
+      "titulo": "Versículo de promesa del año 2026"
+    },
+    "versiculoPortada": {
+      "texto": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree no se pierda, sino que tenga vida eterna.",
+      "cita": "Juan 3:16"
+    },
+    "pestanas": {
+      "titulo": "Lo que hacemos juntos",
+      "estudioBiblico": {
+        "nombre": "Estudio bíblico",
+        "texto": "Leemos la Biblia en grupo y platicamos sobre lo que dice. Puedes hacer cualquier pregunta, aunque sea la primera vez que la abres."
+      },
+      "palabraOracion": {
+        "nombre": "Palabra y oración",
+        "texto": "La Palabra es la Biblia. Orar es platicar con Dios, con tus propias palabras. Queremos aprender a hacer las dos cosas cada día."
+      },
+      "discipulado": {
+        "nombre": "Discipulado",
+        "texto": "Discipulado significa aprender a seguir a Jesús acompañado. Alguien camina contigo, a tu ritmo, y después tú puedes acompañar a otra persona."
+      }
+    },
+    "video": {
+      "titulo": "Conócenos",
+      "pendiente": "video de presentación",
+      "tituloReproductor": "Video de Navegantes Monterrey"
+    },
+    "ministerios": {
+      "titulo": "Encuentra tu lugar"
+    },
+    "proximas": {
+      "titulo": "Próximas actividades",
+      "boton": "Ver todas las actividades"
+    },
+    "instagram": {
+      "titulo": "¿Te gustaría visitarnos?",
+      "texto": "Mándanos un mensaje. Si es tu primera vez, te decimos cómo llegar.",
+      "boton": "Escríbenos"
+    },
+    "estudiantes": {
+      "titulo": "¿Eres estudiante en alguna de estas universidades?",
+      "boton": "¡Únete a nosotros!"
+    }
+  },
+  "quienesSomos": {
+    "titulo": "Quiénes somos",
+    "intro": "Antes de visitarnos, conoce un poco de nosotros.",
+    "queEs": {
+      "titulo": "Qué es Navegantes Monterrey",
+      "texto": "Somos una iglesia cristiana en Monterrey. Una iglesia no es solo un edificio: es una comunidad de personas que quieren conocer a Jesús y acompañarse unas a otras.",
+      "queHacemos": "Qué hacemos",
+      "hacemos": "Estudiamos la Biblia en grupo, platicamos de Jesús con estudiantes en las universidades, memorizamos versículos y convivimos como familia."
+    },
+    "historia": {
+      "titulo": "Nuestra historia en Monterrey",
+      "texto": "Navegantes Monterrey empezó en 2019, cuando Younggyun Hong y Kyunga Lee vinieron de Corea a México como misioneros. Un misionero es alguien que se muda a otro lugar para compartir su fe.",
+      "pendiente": "resto de la historia local"
+    },
+    "pastores": {
+      "titulo": "Recomendaciones de pastores",
+      "texto": "Un pastor es quien cuida y guía a una iglesia.",
+      "pendiente": "recomendaciones de pastores, con nombre y permiso para publicarlas"
+    },
+    "instalaciones": {
+      "titulo": "Instalaciones",
+      "pendiente": "foto de las instalaciones",
+      "pendienteTexto": "descripción de las instalaciones"
+    },
+    "contacto": {
+      "titulo": "Contacto",
+      "texto": "Déjanos tus datos y tu mensaje. Te responderemos.",
+      "nombre": "Nombre",
+      "correo": "Correo",
+      "numero": "Número de teléfono (opcional)",
+      "ayuda": "¿Cómo podemos ayudarte?",
+      "mensaje": "Mensaje",
+      "elige": "Elige una opción",
+      "opciones": {
+        "visitar": "Quiero visitarlos",
+        "estudiar": "Quiero estudiar la Biblia",
+        "orar": "Quiero que oren por mí",
+        "otra": "Otra cosa"
+      },
+      "enviar": "Enviar mensaje",
+      "enviando": "Enviando…",
+      "enviado": "Recibimos tu mensaje. Gracias por escribirnos.",
+      "error": "No se pudo enviar tu mensaje. Inténtalo otra vez o escríbenos por Instagram.",
+      "privacidad": "Usamos tus datos solo para responderte. El mensaje se envía por medio de un servicio externo. Si quieres que borremos tus datos, escríbenos por Instagram.",
+      "pendiente": "correo de la iglesia para recibir los mensajes"
+    },
+    "navigators": {
+      "titulo": "Somos parte de The Navigators",
+      "texto": "The Navigators es un ministerio cristiano internacional que empezó en 1933. Comparte las buenas noticias de Jesús y ayuda a las personas a crecer en Cristo, acompañándose de persona a persona. Navegantes Monterrey es parte de esta familia.",
+      "lema": "Su lema: conocer a Cristo, darlo a conocer y ayudar a otros a hacer lo mismo.",
+      "boton": "Conoce más de The Navigators"
+    }
+  },
+  "ministerios": {
+    "titulo": "Ministerios",
+    "intro": "Un ministerio es una forma de servir y acompañar a un grupo de personas.",
+    "estudioBiblico": {
+      "nombre": "Estudio bíblico",
+      "texto": "Grupos para leer la Biblia y platicar sobre ella. No necesitas saber nada antes de llegar."
+    },
+    "universidades": {
+      "nombre": "Universidades",
+      "texto": "Si estudias la universidad, aquí puedes hacer amigos y estudiar el libro de Juan, que cuenta la vida de Jesús. Lo estudiamos en estos campus:"
+    },
+    "trabajo": {
+      "nombre": "Trabajo",
+      "texto": "Para quienes ya trabajan y quieren vivir su fe también en la oficina y en casa.",
+      "pendiente": "cómo y cuándo se reúne este ministerio"
+    },
+    "ejercito": {
+      "nombre": "Ejército",
+      "texto": "Acompañamiento para personas que sirven en el ejército.",
+      "pendiente": "información del ministerio de ejército en Monterrey"
+    },
+    "misiones": {
+      "nombre": "Misiones",
+      "texto": "Misiones es compartir la fe en otros lugares y culturas. Así llegó Navegantes a Monterrey.",
+      "pendiente": "proyectos de misiones actuales"
+    },
+    "recursos": {
+      "nombre": "Recursos",
+      "texto": "Herramientas para crecer en tu vida diaria.",
+      "devocional": {
+        "nombre": "Tiempo devocional",
+        "texto": "Es un rato cada día para estar a solas con Dios: lees un pasaje corto de la Biblia, piensas en él y oras.",
+        "pendiente": "guía de tiempo devocional"
+      },
+      "memorizacion": {
+        "nombre": "Memorización",
+        "texto": "Aprender versículos de memoria ayuda a recordarlos cuando los necesitas. Un versículo es una parte corta y numerada de la Biblia.",
+        "pendiente": "lista de versículos para memorizar"
+      },
+      "rueda": {
+        "nombre": "La ilustración de la rueda",
+        "texto": "Un dibujo de The Navigators que explica cómo es una vida que sigue a Jesús.",
+        "pendiente": "ilustración de la rueda, con autorización de The Navigators"
+      }
+    }
+  },
+  "actividades": {
+    "titulo": "Actividades",
+    "intro": "Si es tu primera vez, escríbenos antes y te decimos cómo llegar.",
+    "lista": {
+      "dominical": {
+        "nombre": "Reunión dominical",
+        "texto": "La reunión de la iglesia los domingos. Todavía estamos confirmando los detalles."
+      },
+      "enLinea": {
+        "nombre": "En línea",
+        "texto": "Para acompañarnos por internet desde donde estés."
+      },
+      "unoAUno": {
+        "nombre": "Uno a uno",
+        "texto": "Alguien camina contigo, a tu ritmo, para leer la Biblia y platicar."
+      },
+      "juan": {
+        "nombre": "Estudio de Juan",
+        "texto": "Estudiamos en grupo el libro de Juan, que cuenta la vida de Jesús."
+      },
+      "parejas": {
+        "nombre": "Parejas",
+        "texto": "Un espacio para que las parejas aprendan y crezcan juntas."
+      },
+      "veranoSTP": {
+        "nombre": "Summer Training Program",
+        "texto": "Programa de entrenamiento de verano para crecer en la fe."
+      },
+      "inviernoWTP": {
+        "nombre": "Winter Training Program",
+        "texto": "Programa de entrenamiento de invierno para crecer en la fe."
+      },
+      "memorizacion": {
+        "nombre": "Concurso de memorización",
+        "texto": "Aprendemos versículos de la Biblia de memoria y los compartimos en un concurso."
+      },
+      "campamento": {
+        "nombre": "Campamento",
+        "texto": "Unos días fuera de la rutina para convivir y aprender juntos."
+      },
+      "navidad": {
+        "nombre": "Navidad",
+        "texto": "Celebramos juntos el nacimiento de Jesús."
+      },
+      "deportes": {
+        "nombre": "Deportes",
+        "texto": "Hacemos deporte y nos conocemos mejor."
+      },
+      "convivencia": {
+        "nombre": "Convivencia",
+        "texto": "Tiempo para comer, platicar y conocernos."
+      },
+      "evangelismo": {
+        "nombre": "Evangelización en universidades",
+        "texto": "Salimos a platicar de Jesús con estudiantes en la universidad."
+      }
+    },
+    "fotos": "Fotos",
+    "videos": "videos",
+    "comunidad": {
+      "titulo": "Viviendo en comunidad cristiana",
+      "texto": "Fotos y videos de otras actividades que hemos hecho juntos.",
+      "pendiente": "fotos y videos"
+    }
+  },
+  "preguntas": {
+    "titulo": "Preguntas frecuentes",
+    "intro": "Es normal tener dudas antes de ir a un lugar nuevo.",
+    "lista": {
+      "biblia": {
+        "pregunta": "¿Necesito conocer la Biblia?",
+        "respuesta": "No. Ven como estás. Puedes preguntar todo lo que quieras."
+      },
+      "primeraVez": {
+        "pregunta": "Es mi primera vez, ¿qué hago?",
+        "respuesta": "Escríbenos por Instagram y te decimos cómo llegar."
+      },
+      "universitario": {
+        "pregunta": "¿Tengo que ser estudiante universitario?",
+        "respuesta": "No. La iglesia es para cualquier persona que busca una iglesia."
+      },
+      "horario": {
+        "pregunta": "¿Cuándo y dónde se reúnen?",
+        "respuesta": "Estamos confirmando los detalles de la reunión dominical. Escríbenos y te contamos."
+      },
+      "unoAUno": {
+        "pregunta": "¿Qué es el uno a uno?",
+        "respuesta": "Alguien camina contigo, a tu ritmo, para leer la Biblia y platicar."
+      },
+      "costo": {
+        "pregunta": "¿Tiene algún costo?",
+        "respuesta": null
+      },
+      "idiomas": {
+        "pregunta": "¿En qué idiomas son las reuniones?",
+        "respuesta": null
+      },
+      "ninos": {
+        "pregunta": "¿Puedo llevar a mis hijos?",
+        "respuesta": null
+      }
+    },
+    "pendiente": "respuesta",
+    "instagram": {
+      "titulo": "¿Tienes otra pregunta?",
+      "texto": "Escríbenos por Instagram. Con gusto te respondemos."
+    }
+  },
+  "recursos": {
+    "titulo": "Recursos",
+    "intro": "Material para leer, estudiar y memorizar.",
+    "descargar": "Descargar PDF",
+    "verAnimacion": "Ver la animación",
+    "pendiente": "archivo PDF",
+    "puente": {
+      "nombre": "El Puente de la Vida",
+      "texto": "Explica en pocos pasos cómo acercarte a Dios."
+    },
+    "estudios": {
+      "nombre": "Estudios bíblicos",
+      "texto": "Guías para leer la Biblia, solo o en grupo."
+    },
+    "rueda": {
+      "nombre": "La rueda del cristiano obediente",
+      "texto": "Un dibujo de The Navigators que explica cómo es una vida que sigue a Jesús."
+    },
+    "mano": {
+      "nombre": "La mano de la oración",
+      "texto": "Una ayuda para aprender a orar. Orar es platicar con Dios."
+    },
+    "memorizacion": {
+      "nombre": "Versículos para el concurso de memorización",
+      "texto": "Los versículos para prepararte. El concurso es en abril y noviembre."
+    }
+  }
+}

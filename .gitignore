@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel/
+.env*
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+# Copias vacías del repositorio que quedaron dentro de esta carpeta
+/Navegantes-Monterrey/
+/Navegantes-Monterrey-1/

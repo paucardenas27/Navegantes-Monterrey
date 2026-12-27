@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "descripcion": ""
+  },
+  "comun": {
+    "pendiente": "",
+    "traduccion": "",
+    "saltar": "",
+    "menu": "",
+    "cerrar": "",
+    "idioma": "",
+    "instagram": "",
+    "escribenos": "",
+    "verMas": "",
+    "dia": "",
+    "hora": "",
+    "fecha": "",
+    "lugar": "",
+    "campus": "",
+    "video": "",
+    "foto": "",
+    "fotoAnterior": "",
+    "fotoSiguiente": ""
+  },
+  "nav": {
+    "inicio": "",
+    "quienesSomos": "",
+    "ministerios": "",
+    "actividades": "",
+    "preguntas": "",
+    "recursos": ""
+  },
+  "pie": {
+    "lema": ""
+  },
+  "noEncontrada": {
+    "titulo": "",
+    "texto": "",
+    "volver": ""
+  },
+  "inicio": {
+    "puente": {
+      "titulo": "",
+      "anterior": "",
+      "siguiente": "",
+      "reiniciar": "",
+      "de": "",
+      "pasos": {
+        "amor": {
+          "titulo": "",
+          "texto": "",
+          "v1": "",
+          "c1": ""
+        },
+        "comunion": {
+          "texto": ""
+        },
+        "pecado": {
+          "titulo": "",
+          "texto": "",
+          "v1": "",
+          "c1": "",
+          "v2": "",
+          "c2": ""
+        },
+        "esfuerzos": {
+          "titulo": "",
+          "texto": "",
+          "v1": "",
+          "c1": ""
+        },
+        "cruz": {
+          "titulo": "",
+          "texto": "",
+          "v1": "",
+          "c1": "",
+          "v2": "",
+          "c2": ""
+        },
+        "creer": {
+          "titulo": "",
+          "texto": "",
+          "v1": "",
+          "c1": ""
+        },
+        "fe": {
+          "titulo": "",
+          "texto": "",
+          "v1": "",
+          "c1": "",
+          "v2": "",
+          "c2": ""
+        },
+        "oracion": {
+          "titulo": "",
+          "texto": "",
+          "oracion": ""
+        },
+        "invitacion": {
+          "titulo": "",
+          "texto": "",
+          "v1": "",
+          "c1": "",
+          "cierre": ""
+        }
+      },
+      "dibujo": {
+        "descripcion": "",
+        "humano": "",
+        "dios": "",
+        "pecado": "",
+        "pecador": "",
+        "juicio": "",
+        "muerte": "",
+        "moralidad": "",
+        "religion": "",
+        "obras": "",
+        "jesucristo": "",
+        "murio": "",
+        "sepultado": "",
+        "resucito": "",
+        "oir": "",
+        "creer": "",
+        "vida": "",
+        "sinJuicio": "",
+        "deMuerte": "",
+        "aVida": "",
+        "recibir": "",
+        "esteLado": "",
+        "oEsteLado": ""
+      }
+    },
+    "portada": {
+      "titulo": "",
+      "boton": "",
+      "fotoAlt": ""
+    },
+    "versiculo": {
+      "texto": "",
+      "cita": "",
+      "titulo": ""
+    },
+    "versiculoPortada": {
+      "texto": "",
+      "cita": ""
+    },
+    "pestanas": {
+      "titulo": "",
+      "estudioBiblico": {
+        "nombre": "",
+        "texto": ""
+      },
+      "palabraOracion": {
+        "nombre": "",
+        "texto": ""
+      },
+      "discipulado": {
+        "nombre": "",
+        "texto": ""
+      }
+    },
+    "video": {
+      "titulo": "",
+      "pendiente": "",
+      "tituloReproductor": ""
+    },
+    "ministerios": {
+      "titulo": ""
+    },
+    "proximas": {
+      "titulo": "",
+      "boton": ""
+    },
+    "instagram": {
+      "titulo": "",
+      "texto": "",
+      "boton": ""
+    },
+    "estudiantes": {
+      "titulo": "",
+      "boton": ""
+    }
+  },
+  "quienesSomos": {
+    "titulo": "",
+    "intro": "",
+    "queEs": {
+      "titulo": "",
+      "texto": "",
+      "queHacemos": "",
+      "hacemos": ""
+    },
+    "historia": {
+      "titulo": "",
+      "texto": "",
+      "pendiente": ""
+    },
+    "pastores": {
+      "titulo": "",
+      "texto": "",
+      "pendiente": ""
+    },
+    "instalaciones": {
+      "titulo": "",
+      "pendiente": "",
+      "pendienteTexto": ""
+    },
+    "contacto": {
+      "titulo": "",
+      "texto": "",
+      "nombre": "",
+      "correo": "",
+      "numero": "",
+      "ayuda": "",
+      "mensaje": "",
+      "elige": "",
+      "opciones": {
+        "visitar": "",
+        "estudiar": "",
+        "orar": "",
+        "otra": ""
+      },
+      "enviar": "",
+      "enviando": "",
+      "enviado": "",
+      "error": "",
+      "privacidad": "",
+      "pendiente": ""
+    },
+    "navigators": {
+      "titulo": "",
+      "texto": "",
+      "lema": "",
+      "boton": ""
+    }
+  },
+  "ministerios": {
+    "titulo": "",
+    "intro": "",
+    "estudioBiblico": {
+      "nombre": "",
+      "texto": ""
+    },
+    "universidades": {
+      "nombre": "",
+      "texto": ""
+    },
+    "trabajo": {
+      "nombre": "",
+      "texto": "",
+      "pendiente": ""
+    },
+    "ejercito": {
+      "nombre": "",
+      "texto": "",
+      "pendiente": ""
+    },
+    "misiones": {
+      "nombre": "",
+      "texto": "",
+      "pendiente": ""
+    },
+    "recursos": {
+      "nombre": "",
+      "texto": "",
+      "devocional": {
+        "nombre": "",
+        "texto": "",
+        "pendiente": ""
+      },
+      "memorizacion": {
+        "nombre": "",
+        "texto": "",
+        "pendiente": ""
+      },
+      "rueda": {
+        "nombre": "",
+        "texto": "",
+        "pendiente": ""
+      }
+    }
+  },
+  "actividades": {
+    "titulo": "",
+    "intro": "",
+    "lista": {
+      "dominical": {
+        "nombre": "",
+        "texto": ""
+      },
+      "enLinea": {
+        "nombre": "",
+        "texto": ""
+      },
+      "unoAUno": {
+        "nombre": "",
+        "texto": ""
+      },
+      "juan": {
+        "nombre": "",
+        "texto": ""
+      },
+      "parejas": {
+        "nombre": "",
+        "texto": ""
+      },
+      "veranoSTP": {
+        "nombre": "",
+        "texto": ""
+      },
+      "inviernoWTP": {
+        "nombre": "",
+        "texto": ""
+      },
+      "memorizacion": {
+        "nombre": "",
+        "texto": ""
+      },
+      "campamento": {
+        "nombre": "",
+        "texto": ""
+      },
+      "navidad": {
+        "nombre": "",
+        "texto": ""
+      },
+      "deportes": {
+        "nombre": "",
+        "texto": ""
+      },
+      "convivencia": {
+        "nombre": "",
+        "texto": ""
+      },
+      "evangelismo": {
+        "nombre": "",
+        "texto": ""
+      }
+    },
+    "fotos": "",
+    "videos": "",
+    "comunidad": {
+      "titulo": "",
+      "texto": "",
+      "pendiente": ""
+    }
+  },
+  "preguntas": {
+    "titulo": "",
+    "intro": "",
+    "lista": {
+      "biblia": {
+        "pregunta": "",
+        "respuesta": ""
+      },
+      "primeraVez": {
+        "pregunta": "",
+        "respuesta": ""
+      },
+      "universitario": {
+        "pregunta": "",
+        "respuesta": ""
+      },
+      "horario": {
+        "pregunta": "",
+        "respuesta": ""
+      },
+      "unoAUno": {
+        "pregunta": "",
+        "respuesta": ""
+      },
+      "costo": {
+        "pregunta": "",
+        "respuesta": null
+      },
+      "idiomas": {
+        "pregunta": "",
+        "respuesta": null
+      },
+      "ninos": {
+        "pregunta": "",
+        "respuesta": null
+      }
+    },
+    "pendiente": "",
+    "instagram": {
+      "titulo": "",
+      "texto": ""
+    }
+  },
+  "recursos": {
+    "titulo": "",
+    "intro": "",
+    "descargar": "",
+    "verAnimacion": "",
+    "pendiente": "",
+    "puente": {
+      "nombre": "",
+      "texto": ""
+    },
+    "estudios": {
+      "nombre": "",
+      "texto": ""
+    },
+    "rueda": {
+      "nombre": "",
+      "texto": ""
+    },
+    "mano": {
+      "nombre": "",
+      "texto": ""
+    },
+    "memorizacion": {
+      "nombre": "",
+      "texto": ""
+    }
+  }
+}

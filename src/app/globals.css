@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@source "../../src";
+
+/* COLORES Y TIPOGRAFÍAS: este es el único lugar donde se definen (guía de marca versión 2, "Aventura y mar"). */
+@theme inline {
+  --color-*: initial;
+  --color-teal: #008c95;          /* color principal (el más fuerte): fondos, formas y ruta. No para letras */
+  --color-teal-medio: #066a72;    /* un tono más oscuro, solo para el degradado de Inicio */
+  --color-teal-noche: #0a4a52;    /* lo más alto del cielo en Inicio */
+  --color-dorado: #cba244;        /* vela del logo: botones y detalles; texto solo sobre mar hondo */
+  --color-teal-oscuro: #0f3a40;   /* "mar hondo": solo letras (títulos y enlaces) */
+  --color-teal-profundo: #0f3a40; /* "mar hondo": solo letras y trazos del dibujo */
+  --color-coral: #b8432b;         /* solo pendientes */
+  --color-teal-claro: #d6e9e8;    /* "agua baja": fondos de sección */
+  --color-crema: #efe3c2;         /* "arena": solo versículos */
+  --color-tinta: #17282c;         /* texto corrido */
+  --color-linea: #d5dedd;
+  --color-blanco: #ffffff;
+
+  --font-sans: var(--fuente-montserrat), var(--fuente-noto-sans), sans-serif;
+  --font-versiculo: var(--fuente-patrick), cursive; /* versículos: letra a mano y limpia */
+
+  /* Tamaños web de la guía */
+  --text-portada: clamp(2.5rem, 1.5rem + 4vw, 4.5rem);   /* 40 a 72 px */
+  --text-portada--line-height: 1.1;
+  --text-titulo: clamp(1.875rem, 1.3rem + 2.4vw, 3rem);  /* 30 a 48 px */
+  --text-titulo--line-height: 1.2;
+  --text-subtitulo: 1.375rem;                            /* 22 px */
+  --text-subtitulo--line-height: 1.35;
+  --text-cuerpo: 1.125rem;                               /* 18 px */
+  --text-cuerpo--line-height: 1.65;
+  --text-etiqueta: 1rem;                                 /* 16 px */
+  --text-etiqueta--line-height: 1.5;
+  --text-fuente: 0.875rem;                               /* 14 px */
+  --text-fuente--line-height: 1.5;
+  --text-versiculo: clamp(1.625rem, 1.1rem + 2.2vw, 2.75rem); /* 26 a 44 px */
+  --text-versiculo--line-height: 1.4;
+
+  --animate-aparecer: aparecer 0.6s ease-out both;
+  --animate-mecer: mecer 3.5s ease-in-out infinite;
+
+  @keyframes mecer {
+    0%, 100% { transform: rotate(-4deg); }
+    50% { transform: rotate(4deg); }
+  }
+
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { @apply bg-blanco font-sans text-cuerpo text-tinta antialiased; }
+  h1, h2, h3 { @apply font-bold text-teal-oscuro; text-wrap: balance; }
+  h1 { @apply text-portada; }
+  h2 { @apply text-titulo; }
+  h3 { @apply text-subtitulo font-semibold; }
+  :focus-visible { outline: 3px solid var(--color-teal); outline-offset: 2px; }
+  :lang(ko) { font-family: var(--fuente-noto-sans), sans-serif; word-break: keep-all; }
+}
+
+@utility boton {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-6 py-3 text-etiqueta font-semibold transition;
+}
+
+@layer components {
+  .contenedor { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .seccion { @apply py-14 sm:py-20; }
+  .boton-principal { @apply boton bg-dorado text-teal-profundo hover:-translate-y-0.5; }
+  .boton-secundario { @apply boton border-2 border-teal text-teal-oscuro hover:bg-teal-claro; }
+  .boton-dorado { @apply boton bg-dorado text-teal-profundo hover:-translate-y-0.5; }
+  .boton-dorado-borde { @apply boton border-2 border-dorado text-blanco hover:-translate-y-0.5; }
+  /* Página de Inicio: títulos más compactos */
+  .inicio :is(h1, h2) { letter-spacing: -0.025em; line-height: 1.1; }
+  /* Degradado de Inicio: cielo, horizonte dorado y mar */
+  .cielo {
+    background: linear-gradient(in oklab 180deg, var(--color-teal-noche) 0%, var(--color-teal-medio) 22%, color-mix(in oklab, var(--color-teal-medio) 85%, var(--color-teal-claro)) 33%, color-mix(in oklab, var(--color-teal-medio) 66%, var(--color-teal-claro)) 42%, color-mix(in oklab, var(--color-teal-medio) 44%, var(--color-teal-claro)) 50%, color-mix(in oklab, var(--color-teal-medio) 20%, var(--color-teal-claro)) 57%, var(--color-teal-claro) 63%, var(--color-crema) 68%, var(--color-dorado) 74%);
+  }
+  .sol {
+    background: radial-gradient(ellipse 45% 50% at 28% 57%, var(--color-blanco) 0%, var(--color-crema) 12%, rgb(203 162 68 / 0.55) 40%, transparent 72%);
+  }
+  .mar {
+    background: linear-gradient(180deg, color-mix(in srgb, var(--color-teal) 40%, var(--color-blanco)) 0%, var(--color-teal) 75%);
+  }
+  /* Olas del mar: manchas de agua en tonos de azul. Solo brilla la que se toca. */
+  .olas path { transition: fill 0.8s ease, filter 0.8s ease, opacity 0.8s ease; }
+  .olas .clara { fill: color-mix(in srgb, var(--color-teal-claro) 26%, transparent); }
+  .olas .oscura { fill: color-mix(in srgb, var(--color-teal-noche) 20%, transparent); }
+  .olas path.brilla {
+    opacity: 1 !important; fill: color-mix(in srgb, var(--color-blanco) 62%, transparent);
+    filter: drop-shadow(0 0 4px var(--color-blanco)); transition-duration: 0.15s;
+  }
+  .sombra-suave { box-shadow: 0 1px 2px rgb(15 58 64 / 0.06), 0 12px 32px -12px rgb(15 58 64 / 0.18); }
+  .tarjeta { @apply rounded-2xl border border-linea bg-blanco p-6; }
+  .versiculo { font-family: var(--font-versiculo); @apply text-versiculo text-teal-profundo; }
+  .versiculo:lang(ko) { font-family: var(--fuente-noto-serif), serif; word-break: keep-all; }
+}
+
+/* Aparece suavemente al llegar con el scroll. Donde el navegador no lo soporta, se ve normal. */
+@supports (animation-timeline: view()) {
+  .revelar {
+    animation-name: aparecer;
+    animation-timing-function: ease-out;
+    animation-fill-mode: both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 45%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
