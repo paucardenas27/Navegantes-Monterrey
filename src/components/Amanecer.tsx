@@ -7,8 +7,11 @@ export function Amanecer({ conLogo }: { conLogo: boolean }) {
   return (
     <div data-barco="cielo" className="cielo relative -mt-17 flex h-[30rem] justify-center overflow-hidden sm:h-[36rem]">
       {conLogo && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src="/logo/logo-sobre-teal-profundo.svg" alt={sitio.nombre} width={894} height={187} className="relative z-10 mt-28 h-auto w-[65vw] max-w-md animate-aparecer self-start sm:mt-36" />
+        // Centrado entre la barra del menú y el horizonte.
+        <div className="absolute inset-x-0 top-15 bottom-[26%] z-10 flex items-center justify-center">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo/logo-sobre-teal-profundo.svg" alt={sitio.nombre} width={894} height={187} className="h-auto w-[65vw] max-w-md animate-aparecer" />
+        </div>
       )}
       <div aria-hidden className="sol absolute inset-x-0 bottom-0 h-3/5" />
       {/* El mar, con sus olas */}

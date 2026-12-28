@@ -16,7 +16,7 @@ export function Invitacion({ idioma, t }: { idioma: Idioma; t: Textos }) {
           <h2 data-barco="pregunta" className="max-w-4xl text-blanco!">{p.titulo}</h2>
           {/* Lleva al formulario de Quiénes somos */}
           {verPagina("quienesSomos") && visibilidad.secciones.quienesSomos.contacto.visible && (
-            <Link href={`${enlace(idioma, "quienesSomos")}#contacto`} data-barco="boton" className="boton-dorado mt-10">
+            <Link href={`${enlace(idioma, "quienesSomos")}#contacto`} data-barco="boton" className="boton-dorado boton-encendido mt-10">
               {p.boton}
             </Link>
           )}

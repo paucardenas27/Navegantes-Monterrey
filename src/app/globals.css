@@ -92,6 +92,11 @@
     opacity: 1 !important; fill: color-mix(in srgb, var(--color-blanco) 62%, transparent);
     filter: drop-shadow(0 0 4px var(--color-blanco)); transition-duration: 0.15s;
   }
+  /* Botón de Inicio: al pasar el cursor solo sale una sombra oscura alrededor, sin movimiento */
+  .boton-encendido:is(:hover, :focus-visible, :active) {
+    translate: none !important;
+    box-shadow: 0 0 28px 6px rgb(0 0 0 / 0.4);
+  }
   .sombra-suave { box-shadow: 0 1px 2px rgb(15 58 64 / 0.06), 0 12px 32px -12px rgb(15 58 64 / 0.18); }
   .tarjeta { @apply rounded-2xl border border-linea bg-blanco p-6; }
   .versiculo { font-family: var(--font-versiculo); @apply text-versiculo text-teal-profundo; }
